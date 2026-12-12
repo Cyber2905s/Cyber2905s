@@ -17,13 +17,7 @@
 
 ### About me
 
-I’m Piyush, a computer science undergrad at VIT Chennai who ended up spending most of his time on backend systems rather than anything with a UI.
-
-I like taking systems apart to see why they break, then building ones that don’t. Lately that’s meant three projects: a payments ledger that stays correct under concurrent transfers, an event pipeline that survives worker crashes, and a multi-tenant backend where the database itself enforces isolation. Most of my effort went into deciding what each system had to guarantee and proving it with tests and benchmarks.
-
-That’s the part I enjoy most, which is why I’m drawn to technical program management: scoping the work, spotting risks early, and making sure what ships is what was promised. This semester I’m the link between my research team and our faculty guide, keeping reviews and reports on track.
-
-When I want to slow down, I drop into C++ and mess with sockets and threads. I also solve DSA problems regularly.
+I’m Piyush, a computer science undergrad at VIT Chennai. I mostly build backend systems—the part of an app nobody notices until it breaks.
 
 <br>
 
